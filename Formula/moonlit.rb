@@ -1,25 +1,25 @@
 class Moonlit < Formula
   desc "Moonlit CLI: run release pipelines and render their execution."
   homepage "https://moonlit.rs/"
-  version "6.2.1"
+  version "6.2.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.1/moonlit-aarch64-apple-darwin.tar.xz"
-      sha256 "64e26e97bc303f8e90222aea78de13263cb28aaca1864ffbdb9d8cb78d35f51a"
+      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.2/moonlit-aarch64-apple-darwin.tar.xz"
+      sha256 "87301aa7698012a646c0b1b85f55529922cf70ec63d78a9e5539fca037287ea2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.1/moonlit-x86_64-apple-darwin.tar.xz"
-      sha256 "17bcd6da8d570073e9376ac8dff560a77fe35bd605802273e72e6f5e91305e32"
+      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.2/moonlit-x86_64-apple-darwin.tar.xz"
+      sha256 "f2c68f6a25b41d9431bd0bd6b91f0dd2852bff506f4b97aa342f7805b3a07a50"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.1/moonlit-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0bc3fc81cc1127e10803dedb859294fd57211f18254f16ebf6fbc687d6138112"
+      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.2/moonlit-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6058ef79942aca3df26e75035e50439e92c4047cdb205cd3b3be6eea44ef6d38"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.1/moonlit-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2130eee0c49868de9143649f12a133d581332518d0cad50b6a436b845deeaf26"
+      url "https://github.com/wolfware-labs/moonlit/releases/download/moonlit-v6.2.2/moonlit-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a3a989f1ffe76fe0b11fc7265d4e5e7542305bc9e6390103b5be7c0f8fab3357"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
